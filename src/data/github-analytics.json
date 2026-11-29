@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T15:38:27.767Z",
-  "lastSuccessfulRefresh": "2026-11-28T15:38:27.767Z",
+  "generatedAt": "2026-11-29T15:40:09.314Z",
+  "lastSuccessfulRefresh": "2026-11-29T15:40:09.314Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-11-28",
-  "commitAsOf": "2026-11-28",
+  "contributionAsOf": "2026-11-29",
+  "commitAsOf": "2026-11-29",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,50 +22,22 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-10-30",
-      "end": "2026-11-28",
+      "start": "2026-10-31",
+      "end": "2026-11-29",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-08-31",
-      "end": "2026-11-28",
+      "start": "2026-09-01",
+      "end": "2026-11-29",
       "days": 90
     },
     "commits": {
-      "start": "2026-08-31",
-      "end": "2026-11-28",
+      "start": "2026-09-01",
+      "end": "2026-11-29",
       "days": 90
     }
   },
   "contributionDays": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1521,13 +1493,13 @@
     {
       "date": "2026-11-28",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ],
   "commits": [
-    {
-      "repo": "deployment-bags",
-      "date": "2026-08-31"
-    },
     {
       "repo": "deployment-bags",
       "date": "2026-09-09"
