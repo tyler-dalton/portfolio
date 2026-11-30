@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T15:40:09.314Z",
-  "lastSuccessfulRefresh": "2026-11-29T15:40:09.314Z",
+  "generatedAt": "2026-11-30T19:25:47.557Z",
+  "lastSuccessfulRefresh": "2026-11-30T19:25:47.557Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-11-29",
-  "commitAsOf": "2026-11-29",
+  "contributionAsOf": "2026-11-30",
+  "commitAsOf": "2026-11-30",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,18 +22,18 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-10-31",
-      "end": "2026-11-29",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-09-01",
-      "end": "2026-11-29",
+      "start": "2026-09-02",
+      "end": "2026-11-30",
       "days": 90
     },
     "commits": {
-      "start": "2026-09-01",
-      "end": "2026-11-29",
+      "start": "2026-09-02",
+      "end": "2026-11-30",
       "days": 90
     }
   },
@@ -1496,6 +1496,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ],
