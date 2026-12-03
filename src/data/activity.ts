@@ -181,17 +181,26 @@ const changelogSource: DatedEntry[] = [
 
 const timelineSource: DatedEntry[] = [
   {
-    id: "panoptes",
+    id: "awetomaton",
     date: "2026-05-18",
     end: "2026-08-14",
-    dateLabel: "May 18 – August 14, 2026",
-    title: "Panoptes",
+    dateLabel: "Summer 2026",
+    title: "Awetomaton",
     details: [
-      "The published case study describes a portable Kubernetes observability platform for RKE2 and OpenShift, built in summer 2026.",
-      "The resume and the case study do not use the same job title for this work, so this page does not pick one.",
+      "Awetomaton is a defense contractor in Beavercreek, Ohio supporting work at Wright Patterson Air Force Base (WPAFB).",
+      "As a Platform Engineer Intern, I helped aide in building the observability platform for the Overhead Persistent Infrared (OPIR) contract.",
+      "See Panoptes for the full story.",
     ],
     href: "/work/projects/panoptes",
-    hrefLabel: "Read the case study",
+    hrefLabel: "Read the Panoptes case study",
+    tasks: [
+      {
+        title: "Panoptes",
+        date: "2026-05-18",
+        end: "2026-08-14",
+        dateLabel: "Summer 2026",
+      }
+    ]
   },
   {
     id: "homelab",
