@@ -64,6 +64,17 @@ function publish(entries: DatedEntry[]): DatedEntry[] {
 
 const changelogSource: DatedEntry[] = [
   {
+    id: "awetomaton",
+    date: "2026-12-02",
+    dateLabel: "December 2, 2026",
+    title: "Awetomaton",
+    details: [
+      "Added time at Awetomaton to the Gantt chart.",
+    ],
+    href: "/activity/timeline",
+    hrefLabel: "Timeline"
+  },
+  {
     id: "activity-analytics",
     date: "2026-10-24",
     dateLabel: "October 24, 2026",
