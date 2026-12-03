@@ -64,12 +64,15 @@ function publish(entries: DatedEntry[]): DatedEntry[] {
 
 const changelogSource: DatedEntry[] = [
   {
-    id: "awetomaton",
+    id: "gantt-content",
     date: "2026-12-02",
     dateLabel: "December 2, 2026",
-    title: "Awetomaton",
+    title: "Adding content to Gantt chart",
     details: [
-      "Added time at Awetomaton to the Gantt chart.",
+      "Added more content to the Gantt chart.",
+      "Added Olympus Kubernetes cluster and Pantheon Agentic Environment as subtasks to my homelab",
+      "Added teaching assistant role and open-source contributing",
+      "Nested Panoptes as a subtask under Awetomaton internship.",
     ],
     href: "/activity/timeline",
     hrefLabel: "Timeline"
@@ -181,6 +184,44 @@ const changelogSource: DatedEntry[] = [
 
 const timelineSource: DatedEntry[] = [
   {
+    id: "uc-techops",
+    date: "2026-08-24",
+    dateLabel: "August 24, 2026 – Present",
+    title: "UC TechOps Founder",
+    details: [
+      "Designing lab infrastructure and curriculum to give students hands-on experience with enterprise networking equipment.",
+      "Building a student organization from the ground up to expand the initiative beyond the classroom.",
+    ],
+    href: "/work/projects/uc-techops",
+    hrefLabel: "UC TechOps",
+  },
+  {
+    id: "oss",
+    date: "2026-07-01",
+    dateLabel: "July 2026",
+    title: "Open Source Contributor",
+    details: [
+      "I contribute to the Grafana Helm charts because the tooling is central to the Kubernetes observability work I build.",
+      "Working with the charts in real clusters gives me a practical view of the rough edges people hit when deploying Grafana at scale.",
+      "I focus on making useful, reviewable contributions while growing my experience in collaborative software development.",
+    ],
+    href: "https://github.com/grafana-community/helm-charts",
+    hrefLabel: "Grafana Community Helm Charts",
+    external: true,
+  },
+  {
+    id: "teaching-assistant",
+    date: "2026-08-24",
+    end: "2026-12-11",
+    dateLabel: "Fall 2026",
+    title: "Teaching Assistant",
+    details: [
+      "Supported 143 students across four sections of both Fundamentals of Information Technology and Computer Networking.",
+      "Independently designed and instructed 4 labs and one lecture.",
+      "Specifically assigned to Assist in FYE courses to bring enthusiasm and engagement to the first-year students.",
+    ],
+  },
+  {
     id: "awetomaton",
     date: "2026-05-18",
     end: "2026-08-14",
@@ -214,6 +255,18 @@ const timelineSource: DatedEntry[] = [
     href: "https://github.com/tyler-dalton/homelab-infra",
     hrefLabel: "homelab-infra",
     external: true,
+    tasks: [
+      {
+        title: "Enterprise k8s Cluster",
+        date: "2026-02-01",
+        dateLabel: "Ongoing",
+      },
+      {
+        title: "Pantheon Agentic Environment",
+        date: "2026-06-01",
+        dateLabel: "Ongoing",
+      }
+    ]
   },
 ];
 
