@@ -6004,14 +6004,30 @@
             width="10"
             height="10"
             rx="2"
-            fill="#405467"
+            fill="#1a4a6b"
             data-date="2026-12-06"
+            data-count="5"
+            tabindex="0"
+            role="img"
+            aria-label="2026-12-06: 5 contributions"
+          >
+            <title>2026-12-06: 5 contributions</title>
+          </rect>
+        
+          <rect
+            x="710"
+            y="37"
+            width="10"
+            height="10"
+            rx="2"
+            fill="#405467"
+            data-date="2026-12-07"
             data-count="0"
             tabindex="0"
             role="img"
-            aria-label="2026-12-06: 0 contributions"
+            aria-label="2026-12-07: 0 contributions"
           >
-            <title>2026-12-06: 0 contributions</title>
+            <title>2026-12-07: 0 contributions</title>
           </rect>
         
 
