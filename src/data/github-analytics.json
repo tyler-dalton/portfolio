@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T18:41:16.798Z",
-  "lastSuccessfulRefresh": "2026-12-08T18:41:16.798Z",
+  "generatedAt": "2026-12-09T21:15:09.254Z",
+  "lastSuccessfulRefresh": "2026-12-09T21:15:09.254Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-12-08",
-  "commitAsOf": "2026-12-08",
+  "contributionAsOf": "2026-12-09",
+  "commitAsOf": "2026-12-09",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,18 +22,18 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-11-09",
-      "end": "2026-12-08",
+      "start": "2026-11-10",
+      "end": "2026-12-09",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-09-10",
-      "end": "2026-12-08",
+      "start": "2026-09-11",
+      "end": "2026-12-09",
       "days": 90
     },
     "commits": {
-      "start": "2026-09-10",
-      "end": "2026-12-08",
+      "start": "2026-09-11",
+      "end": "2026-12-09",
       "days": 90
     }
   },
@@ -1504,6 +1504,10 @@
     },
     {
       "date": "2026-12-08",
+      "count": 9
+    },
+    {
+      "date": "2026-12-09",
       "count": 0
     }
   ],
@@ -5783,6 +5787,42 @@
     {
       "repo": "homelab-infra",
       "date": "2026-12-06"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-09"
     }
   ],
   "repositories": [
@@ -5798,7 +5838,7 @@
       "url": "https://github.com/tyler-dalton/dotfiles",
       "languages": {
         "Lua": 13513,
-        "Shell": 26817
+        "Shell": 26414
       }
     },
     {
