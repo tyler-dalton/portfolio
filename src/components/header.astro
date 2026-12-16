@@ -4,11 +4,11 @@ const currentPath = Astro.url.pathname;
 ---
 <header class="site-header bg-[var(--page-background)] text-[var(--page-foreground)]">
   <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between px-4 py-2">
-    <h1 class="m-0">
+    <div class="m-0">
       <a href="/"
       class="text-3xl font-bold tracking-tight text-[var(--page-foreground)] no-underline transition-colors hover:text-[var(--page-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--page-accent)]">
       Tyler Dalton</a>
-    </h1>
+    </div>
     <div class="flex items-center gap-1 md:hidden">
       <button
         type="button"

@@ -3,6 +3,7 @@ import Header from "../components/header.astro";
 import CommandPalette from "../components/command-palette.astro";
 import Footer from "../components/footer.astro";
 import "../styles/global.css";
+import SEO from "../components/seo.astro";
 
 const {
   title = "Tyler Dalton",
@@ -31,6 +32,9 @@ const socialImageURL = new URL(image, Astro.site);
     <!-- Canonical states -->
     <link rel="canonical" href={canonicalURL} />
     <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Structured Data -->
+    {Astro.url.pathname === "/" && <SEO />}
 
     <!-- FOR THE CRAWLERS!!! -->
     <meta property="og:type" content="website" />
