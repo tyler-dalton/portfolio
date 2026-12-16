@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T02:26:44.113Z",
-  "lastSuccessfulRefresh": "2026-12-16T02:26:44.113Z",
+  "generatedAt": "2026-12-16T17:21:46.342Z",
+  "lastSuccessfulRefresh": "2026-12-16T17:21:46.342Z",
   "timezone": "UTC",
   "contributionAsOf": "2026-12-16",
   "commitAsOf": "2026-12-16",
@@ -1500,11 +1500,11 @@
     },
     {
       "date": "2026-12-14",
-      "count": 1
+      "count": 5
     },
     {
       "date": "2026-12-15",
-      "count": 0
+      "count": 9
     },
     {
       "date": "2026-12-16",
@@ -5587,6 +5587,46 @@
     {
       "repo": "homelab-infra",
       "date": "2026-12-15"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-15"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-15"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-15"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-15"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "portfolio",
+      "date": "2026-12-16"
     }
   ],
   "repositories": [
@@ -5618,11 +5658,11 @@
       "name": "portfolio",
       "url": "https://github.com/tyler-dalton/portfolio",
       "languages": {
-        "Astro": 115843,
+        "Astro": 145296,
         "CSS": 79407,
         "HTML": 72080,
         "JavaScript": 38924,
-        "MDX": 14349,
+        "MDX": 23976,
         "TypeScript": 115237
       }
     },
