@@ -1,0 +1,607 @@
+---
+const indicators = [
+  {
+    id: "sender",
+    title: "Suspicious Sender",
+    explanation:
+      "The sender's email domain does not match the organization it claims to represent.",
+    tip: "Always verify the sender's full email address, not just their display name.",
+  },
+  {
+    id: "urgency",
+    title: "Artificial Urgency",
+    explanation:
+      "The message pressures the recipient into acting immediately by threatening account suspension.",
+    tip: "Verify unexpected account notifications independently before taking action.",
+  },
+  {
+    id: "link",
+    title: "Suspicious Link",
+    explanation:
+      "The destination of the embedded link does not match the claimed service provider.",
+    tip: "Inspect link destinations before opening them.",
+  },
+];
+---
+
+<section
+  data-phishnet-demo
+  class="phishnet-demo my-10 rounded-xl border
+  border-[var(--page-border)]
+  bg-[color-mix(in_srgb,var(--page-foreground)_4%,transparent)]
+  p-5 sm:p-8"
+>
+
+  <div class="flex items-center justify-between gap-4">
+    <h3 class="!m-0 text-xl font-semibold">
+      Spot the Phish
+    </h3>
+
+    <span data-score aria-live="polite" class="font-mono text-lg">
+      0/3
+    </span>
+  </div>
+
+  <p class="mt-2 text-sm text-[var(--page-secondary)]">
+    Identify three suspicious elements in the email below.
+    Select anything you believe is a phishing indicator.
+  </p>
+
+  <!-- Progress bar -->
+  <div
+    class="mt-4 h-2 overflow-hidden rounded-full
+    bg-[var(--page-border)]"
+    role="progressbar"
+    aria-label="Phishing indicators identified"
+    aria-valuemin="0"
+    aria-valuemax="3"
+    aria-valuenow="0"
+    data-progress
+  >
+    <div
+      data-progress-bar
+      class="h-full rounded-full bg-sky-400
+      transition-all duration-300"
+      style="width: 0%"
+    ></div>
+  </div>
+
+  <!-- Simulated email -->
+  <div class="email-container mt-6">
+
+    <h4 class="email-subject">
+      Account subscription notification
+    </h4>
+
+    <div class="email-header">
+      <div class="email-avatar" aria-hidden="true">
+        AS
+      </div>
+
+      <div>
+        <strong>Account Support</strong>
+
+        <button
+          type="button"
+          class="indicator sender-address"
+          data-indicator="sender"
+        >
+          support@unrelated-domain.example
+        </button>
+
+        <span class="email-recipient">
+          To: Employee
+        </span>
+      </div>
+    </div>
+
+    <div class="email-body">
+      <h4>Subscription Services</h4>
+
+      <p>Hello,</p>
+
+      <p>
+        We are contacting you regarding your
+        account subscription.
+      </p>
+
+      <p>
+        <button
+          type="button"
+          class="indicator"
+          data-indicator="urgency"
+        >
+          Immediate action is required to prevent
+          account suspension.
+        </button>
+      </p>
+
+      <p>
+        <button
+          type="button"
+          class="indicator email-link"
+          data-indicator="link"
+        >
+          Review subscription details
+        </button>
+      </p>
+
+      <p>
+        Thank you,
+      </p>
+
+      <p>Account Services Team</p>
+    </div>
+  </div>
+
+  <!-- Indicator explanations -->
+  {indicators.map((indicator) => (
+    <dialog
+      class="phishnet-modal"
+      data-dialog={indicator.id}
+      aria-label={indicator.title}
+    >
+      <div class="modal-icon">
+        ✓
+      </div>
+
+      <p class="modal-eyebrow">
+        Indicator Identified
+      </p>
+
+      <h3>{indicator.title}</h3>
+
+      <p class="modal-description">
+        {indicator.explanation}
+      </p>
+
+      <div class="security-tip">
+        <span>Security Tip</span>
+        <p>{indicator.tip}</p>
+      </div>
+
+      <button
+        type="button"
+        class="modal-button"
+        data-continue
+      >
+        Continue
+      </button>
+    </dialog>
+  ))}
+
+  <!-- Completion popup -->
+  <dialog
+    class="phishnet-modal completion-modal"
+    data-completion
+    aria-label="Congratulations, training completed"
+  >
+    <div class="modal-icon">
+      ✓
+    </div>
+
+    <p class="modal-eyebrow">
+      Training Complete
+    </p>
+
+    <h3>Congratulations!</h3>
+
+    <div class="completion-score">
+      100%
+    </div>
+
+    <p class="modal-description">
+      You've successfully identified all three
+      phishing indicators.
+    </p>
+
+    <p class="modal-description">
+      You just completed a miniature security awareness
+      exercise inspired by PhishNet.
+    </p>
+
+    <button
+      type="button"
+      class="modal-button"
+      data-finish
+    >
+      Finish Training
+    </button>
+
+    <button
+      type="button"
+      class="modal-button secondary-button"
+      data-retry
+    >
+      Try Again
+    </button>
+  </dialog>
+
+  <div class="mt-5 flex flex-wrap items-center
+    justify-between gap-3">
+    <button
+      type="button"
+      data-reset
+      class="rounded-lg border border-[var(--page-border)]
+      px-4 py-2 text-sm transition-colors
+      hover:bg-[color-mix(in_srgb,var(--page-foreground)_8%,transparent)]"
+    >
+      Reset Exercise
+    </button>
+
+  </div>
+
+  <p class="mt-4 font-mono text-xs text-[var(--page-muted)]">
+    Educational simulation. No active external links,
+    credential collection, or email transmission.
+  </p>
+</section>
+
+<script>
+  function initializePhishnet() {
+    document
+      .querySelectorAll<HTMLElement>("[data-phishnet-demo]")
+      .forEach((demo) => {
+        if (demo.dataset.initialized) return;
+        demo.dataset.initialized = "true";
+
+        const found = new Set<string>();
+        let completed = false;
+
+        const indicators =
+          demo.querySelectorAll<HTMLButtonElement>(
+            "[data-indicator]"
+          );
+
+        const score = demo.querySelector("[data-score]");
+        const progress = demo.querySelector("[data-progress]");
+
+        const progressBar =
+          demo.querySelector<HTMLElement>(
+            "[data-progress-bar]"
+          );
+
+        const completion =
+          demo.querySelector<HTMLDialogElement>(
+            "[data-completion]"
+          );
+
+        function updateProgress() {
+          const total = found.size;
+
+          if (score) score.textContent = `${total}/3`;
+
+          progress?.setAttribute(
+            "aria-valuenow",
+            String(total)
+          );
+
+          if (progressBar) {
+            progressBar.style.width =
+              `${(total / 3) * 100}%`;
+
+            progressBar.classList.toggle(
+              "bg-green-400",
+              total === 3
+            );
+
+            progressBar.classList.toggle(
+              "bg-sky-400",
+              total !== 3
+            );
+          }
+        }
+
+        function resetExercise() {
+          found.clear();
+          completed = false;
+
+          indicators.forEach((indicator) => {
+            indicator.classList.remove("identified");
+          });
+
+          if (completion?.open) completion.close();
+
+          updateProgress();
+        }
+
+        indicators.forEach((indicator) => {
+          indicator.addEventListener("click", () => {
+            const id = indicator.dataset.indicator;
+
+            if (!id) return;
+
+            found.add(id);
+            indicator.classList.add("identified");
+
+            updateProgress();
+
+            const dialog =
+              demo.querySelector<HTMLDialogElement>(
+                `[data-dialog="${id}"]`
+              );
+
+            if (dialog && !dialog.open) {
+              dialog.showModal();
+            }
+          });
+        });
+
+        demo
+          .querySelectorAll<HTMLDialogElement>("[data-dialog]")
+          .forEach((dialog) => {
+            dialog
+              .querySelector("[data-continue]")
+              ?.addEventListener("click", () => {
+                dialog.close();
+              });
+
+            dialog.addEventListener("close", () => {
+              if (found.size === 3 && !completed) {
+                completed = true;
+                completion?.showModal();
+              }
+            });
+          });
+
+        demo
+          .querySelector("[data-finish]")
+          ?.addEventListener("click", () => {
+            completion?.close();
+          });
+
+        demo
+          .querySelector("[data-reset]")
+          ?.addEventListener("click", resetExercise);
+
+        demo
+          .querySelector("[data-retry]")
+          ?.addEventListener("click", resetExercise);
+      });
+  }
+
+  initializePhishnet();
+
+  document.addEventListener(
+    "astro:page-load",
+    initializePhishnet
+  );
+</script>
+
+<style>
+  .email-container {
+    background: #ffffff;
+    color: #242424;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .email-subject {
+    color: #171717;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 1.25rem;
+    margin: 0;
+  }
+
+  .email-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0 1.25rem 1.25rem;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 0.875rem;
+  }
+
+  .email-avatar {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .sender-address {
+    display: block;
+    color: #64748b;
+    font-size: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+
+  .email-recipient {
+    display: block;
+    color: #64748b;
+    font-size: 0.75rem;
+  }
+
+  .email-body {
+    padding: 1.5rem 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .email-body h4 {
+    color: #171717;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 1rem;
+  }
+
+  .email-body p {
+    color: #333333;
+    margin: 0 0 1rem;
+  }
+
+  .indicator {
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 2px 4px;
+    transition: background 150ms ease;
+  }
+
+  .indicator:hover {
+    background: #e2e8f0;
+  }
+
+  .indicator:focus-visible {
+    outline: 2px solid #0284c7;
+    outline-offset: 3px;
+  }
+
+  .indicator.identified {
+    background: #fee2e2;
+    color: #b91c1c;
+    outline: 1px solid #ef4444;
+  }
+
+  .email-link {
+    color: #2563eb;
+    text-decoration: underline;
+  }
+
+  /* Centered modal */
+
+  .phishnet-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: calc(100% - 2rem);
+    max-width: 440px;
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+    padding: 2rem;
+    border: 1px solid var(--page-border);
+    border-radius: 16px;
+    background: var(--page-background);
+    color: var(--page-foreground);
+    text-align: center;
+    box-shadow: 0 20px 60px #0005;
+  }
+
+  .phishnet-modal::backdrop {
+    background: rgb(0 0 0 / 65%);
+    backdrop-filter: blur(4px);
+  }
+
+  .phishnet-modal[open] {
+    animation: modal-enter 180ms ease-out;
+  }
+
+  .modal-icon {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: rgb(34 197 94 / 15%);
+    color: #4ade80;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  .modal-eyebrow {
+    font-family: monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--page-muted);
+  }
+
+  .phishnet-modal h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0.75rem 0;
+  }
+
+  .modal-description {
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--page-secondary);
+    margin: 0.75rem 0;
+  }
+
+  .security-tip {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    text-align: left;
+    border-left: 3px solid #38bdf8;
+    border-radius: 4px;
+    background: rgb(56 189 248 / 8%);
+  }
+
+  .security-tip span {
+    font-family: monospace;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--page-secondary);
+  }
+
+  .security-tip p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin: 0.5rem 0 0;
+  }
+
+  .modal-button {
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: var(--page-foreground);
+    color: var(--page-background);
+    font-weight: 600;
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+
+  .modal-button:hover {
+    opacity: 0.85;
+  }
+
+  .secondary-button {
+    background: transparent;
+    color: var(--page-foreground);
+    border: 1px solid var(--page-border);
+  }
+
+  .completion-score {
+    font-family: monospace;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #4ade80;
+    margin: 1rem 0;
+  }
+
+  .email-header strong {
+    color: #171717;
+  }
+
+  @keyframes modal-enter {
+    from {
+      opacity: 0;
+      transform: translateY(10px) scale(0.97);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .phishnet-modal[open] {
+      animation: none;
+    }
+  }
+</style>

@@ -1,0 +1,92 @@
+---
+const roles = [
+  {
+    title: "Manager",
+    accent: "border-sky-500",
+    description: "Organizational oversight",
+    tasks: [
+      "Create training tasks",
+      "Manage employees and groups",
+      "Assign training",
+    ],
+  },
+  {
+    title: "Employee",
+    accent: "border-emerald-500",
+    description: "Individual security awareness",
+    tasks: [
+      "Review assigned training",
+      "Complete training activities",
+      "Review individual performance",
+    ],
+  },
+];
+---
+
+<section
+  class="my-10 rounded-xl border border-[var(--page-border)]
+  bg-[color-mix(in_srgb,var(--page-foreground)_4%,transparent)]
+  p-5 sm:p-8"
+  aria-label="PhishNet application workflow"
+>
+  <div class="mx-auto max-w-xs rounded-lg border
+    border-[var(--page-border)]
+    bg-[var(--page-background)] p-4 text-center">
+    <h4 class="font-semibold text-[var(--page-foreground)]">
+      PhishNet
+    </h4>
+    <p class="mt-1 text-sm text-[var(--page-muted)]">
+      Centralized training platform
+    </p>
+  </div>
+
+  <div class="py-3 text-center text-xl
+    text-[var(--page-muted)]" aria-hidden="true">
+    ↓
+  </div>
+
+  <div class="grid gap-4 sm:grid-cols-2">
+    {roles.map((role) => (
+      <article
+        class:list={[
+          "rounded-lg border border-l-4 border-[var(--page-border)] bg-[var(--page-background)] p-4",
+          role.accent,
+        ]}
+      >
+        <h4 class="font-semibold text-[var(--page-foreground)]">
+          {role.title}
+        </h4>
+
+        <p class="mt-1 text-sm text-[var(--page-muted)]">
+          {role.description}
+        </p>
+
+        <ul class="mt-4 space-y-2" role="list">
+          {role.tasks.map((task) => (
+            <li class="rounded border border-[var(--page-border)]
+              px-3 py-2 text-sm text-[var(--page-secondary)]">
+              {task}
+            </li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+
+  <div class="py-3 text-center text-xl
+    text-[var(--page-muted)]" aria-hidden="true">
+    ↓
+  </div>
+
+  <div class="rounded-lg border border-[var(--page-border)]
+    bg-[var(--page-background)] p-4 text-center">
+    <h4 class="font-semibold text-[var(--page-foreground)]">
+      Performance & Analytics
+    </h4>
+
+    <p class="mt-2 text-sm text-[var(--page-secondary)]">
+      Training scores, completion history, individual
+      progress, and organizational performance.
+    </p>
+  </div>
+</section>

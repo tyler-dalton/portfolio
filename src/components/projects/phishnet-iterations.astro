@@ -1,0 +1,115 @@
+---
+const audiences = [
+  "Interns",
+  "Entry-level employees",
+  "Tenured corporate employees",
+];
+
+const iterations = [
+  {
+    title: "Groups & Organizations",
+    detail: "Organize employees into manageable groups.",
+  },
+  {
+    title: "Task Management",
+    detail: "Centralize the management of training activities.",
+  },
+  {
+    title: "Streamlined Assignments",
+    detail: "Simplify individual and bulk training assignments.",
+  },
+  {
+    title: "Settings Menu",
+    detail: "Provide a dedicated location for user settings.",
+  },
+];
+---
+
+<section
+  class="relative left-1/2 my-10 w-[calc(100vw-2rem)]
+  max-w-[1100px] -translate-x-1/2 rounded-xl border
+  border-[var(--page-border)]
+  bg-[color-mix(in_srgb,var(--page-foreground)_4%,transparent)]
+  p-5 sm:p-8"
+  aria-label="PhishNet testing and iterations"
+>
+  <p class="font-mono text-xs uppercase tracking-widest
+    text-[var(--page-muted)]">
+    Testing methodology
+  </p>
+
+  <div class="mt-4 grid items-center gap-3
+    sm:grid-cols-[1fr_auto_1fr]">
+    <article class="rounded-lg border border-[var(--page-border)]
+      bg-[var(--page-background)] p-4">
+      <h4 class="font-semibold text-[var(--page-foreground)]">
+        Guerrilla Testing
+      </h4>
+      <p class="mt-2 text-sm text-[var(--page-secondary)]">
+        Exploratory feedback and initial usability evaluation.
+      </p>
+    </article>
+
+    <div class="text-center text-xl text-[var(--page-muted)]"
+      aria-hidden="true">
+      <span class="sm:hidden">↓</span>
+      <span class="hidden sm:inline">→</span>
+    </div>
+
+    <article class="rounded-lg border border-[var(--page-border)]
+      bg-[var(--page-background)] p-4">
+      <h4 class="font-semibold text-[var(--page-foreground)]">
+        Intentional Testing
+      </h4>
+      <p class="mt-2 text-sm text-[var(--page-secondary)]">
+        Evaluation focused on the intended corporate audience.
+      </p>
+    </article>
+  </div>
+
+  <div class="mt-6 border-t border-[var(--page-border)] pt-6">
+    <p class="font-mono text-xs uppercase tracking-widest
+      text-[var(--page-muted)]">
+      Target users
+    </p>
+
+    <div class="mt-4 grid gap-3 sm:grid-cols-3">
+      {audiences.map((audience) => (
+        <div class="rounded-lg border border-[var(--page-border)]
+          px-4 py-3 text-center text-sm
+          text-[var(--page-secondary)]">
+          {audience}
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <div class="py-5 text-center text-xl
+    text-[var(--page-muted)]" aria-hidden="true">
+    ↓
+  </div>
+
+  <p class="font-mono text-xs uppercase tracking-widest
+    text-[var(--page-muted)]">
+    Product iterations
+  </p>
+
+  <div class="mt-4 grid gap-3 sm:grid-cols-2">
+    {iterations.map((iteration, index) => (
+      <article class="rounded-lg border border-[var(--page-border)]
+        bg-[var(--page-background)] p-4">
+        <p class="font-mono text-xs text-[var(--page-muted)]">
+          Iteration {index + 1}
+        </p>
+
+        <h4 class="mt-2 font-semibold text-[var(--page-foreground)]">
+          {iteration.title}
+        </h4>
+
+        <p class="mt-2 text-sm text-[var(--page-secondary)]">
+          {iteration.detail}
+        </p>
+      </article>
+    ))}
+  </div>
+</section>
