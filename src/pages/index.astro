@@ -4,6 +4,8 @@ import AboutTerminal from "../components/terminal.astro";
 import SelectedWork from "../components/projects/selected-work.astro";
 import ContributionGraph from "../components/contribution-graph.astro";
 import { analytics } from "../lib/analytics-view";
+import { Image } from "astro:assets";
+import headshot from "../assets/headshot.jpg";
 ---
 
 <Layout title="Tyler Dalton | Cybersecurity & Systems Administration"
@@ -15,9 +17,17 @@ import { analytics } from "../lib/analytics-view";
     <div class="mx-auto flex max-w-[1100px] flex-col items-center gap-12 md:flex-row">
       <!-- Headshot -->
       <div>
-        <img
-          src="/media/headshot.jpg"
+        <Image
+          src={headshot}
           alt="Professional headshot of Tyler Dalton"
+          width={680}
+          widths={[260, 340, 520, 680]}
+          sizes="(min-width: 768px) 340px, 260px"
+          format="webp"
+          quality={85}
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
           class="h-[260px] w-[260px] rounded-full border-3 border-[var(--page-border)] object-cover shadow-[0_18px_40px_rgba(0,0,0,0.18)] md:h-[340px] md:w-[340px]"
         />
       </div>
