@@ -64,6 +64,16 @@ function publish(entries: DatedEntry[]): DatedEntry[] {
 
 const changelogSource: DatedEntry[] = [
   {
+    id: "patches-12-16-2026",
+    date: "2025-12-16",
+    dateLabel: "December 2116026",
+    title: "Patching security vulnerabilities",
+    details: [
+      "Patched 1 critical and 5 high severity vulnerabilities.",
+      "Omitted 3 low severity vulnerabilities as they are not supported by the current Node.js version.",
+    ],
+  },
+  {
     id: "gantt-content",
     date: "2026-12-02",
     dateLabel: "December 2, 2026",
@@ -183,6 +193,20 @@ const changelogSource: DatedEntry[] = [
 ];
 
 const timelineSource: DatedEntry[] = [
+  {
+    id: "phishnet",
+    date: "2025-08-14",
+    end: "2025-12-11",
+    dateLabel: "Fall 2025",
+    title: "Corporate Phishing Simulation (Operation PhishNet)",
+    details: [
+      "Led a six-person project team in developing PhishNet, a corporate phishing training and cybersecurity awareness platform.",
+      "Managed project requirements, team coordination, deliverables, and iterative user testing throughout the development lifecycle.",
+      "Delivered the final product presentation, earning first place among competing class projects.",
+    ],
+    href: "/work/projects/phishnet",
+    hrefLabel: "PhishNet",
+  },
   {
     id: "uc-techops",
     date: "2026-08-24",
