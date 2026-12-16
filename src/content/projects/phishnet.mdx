@@ -16,6 +16,7 @@ categories:
 technologies:
   - Project Management
   - UI/UX
+  - Cybersecurity Awareness
 
 summary: >
   A cybersecurity awareness and employee management platform
@@ -33,6 +34,13 @@ stats:
   - value: "1st"
     label: Class Presentation
     detail: Awarded first place in the final class project presentations.
+
+links:
+  - label: View Live Application
+    url: https://fishnet.replit.app/public/
+
+  - label: View Lead Developer's Case Study
+    url: https://gabrielbeebe.com/portfolio/phishnet
 
 media:
   hero: /media/phishnet/phishnet.jpg
@@ -63,7 +71,7 @@ import PhishNetTeam from "../../components/projects/phishnet-team.astro";
 import PhishNetWorkflow from "../../components/projects/phishnet-workflow.astro";
 import PhishNetIterations from "../../components/projects/phishnet-iterations.astro";
 import PhishNetDemo from "../../components/projects/phishnet-demo.astro";
-import ProjectScreenshot from "../../components/projects/screenshot.astro";
+import Screenshot from "../../components/projects/screenshot.astro";
 
 ## Overview
 
@@ -120,6 +128,19 @@ assignment completion and submission.
 The team was structured around distinct responsibilities, including project management,
 application development, testing management, and user experience analysis.
 
+<PhishNetTeam />
+
+The technical implementation of PhishNet was led by
+[Gabe Beebe](https://gabrielbeebe.com/portfolio/phishnet),
+our lead developer. The application was developed using
+Replit, with testing and UX analysis distributed across
+the remaining team members.
+
+While Gabe led application development, my responsibilities
+centered around coordinating the team, defining project
+requirements, managing deliverables, and communicating
+the value of our solution.
+
 ## Approach
 
 We approached development by identifying our target users and defining the scenarios
@@ -133,25 +154,61 @@ to evaluate the application and incorporate additional functionality as requirem
 
 ## Application Design
 
-PhishNet was organized around two distinct user experiences within a shared application.
+PhishNet was organized around two distinct user experiences
+within a shared application.
+
+<PhishNetWorkflow />
+
+<Screenshot
+  src="/media/phishnet/login.png"
+  alt="PhishNet login interface with employee and manager options."
+  caption="Application entry point for employees and managers."
+/>
 
 ### Employee Experience
 
-The employee dashboard provides a centralized interface for viewing assigned training,
-reviewing deadlines, completing tasks, and monitoring individual performance.
+The employee dashboard provides a centralized interface for
+viewing assigned training, reviewing deadlines, completing
+tasks, and monitoring individual performance.
 
-Employees can reference previously completed training, visualize assessment results over time,
-and export performance information through PDF and CSV reports.
+Employees can reference previously completed training,
+visualize assessment results over time, and export
+performance information through PDF and CSV reports.
+
+<Screenshot
+  src="/media/phishnet/employee.png"
+  alt="Employee dashboard displaying training assignments and performance."
+  caption="Employee training dashboard and individual performance analytics."
+  wide
+/>
 
 ### Manager Experience
 
-The manager dashboard provides organizational oversight through employee management,
-training assignment workflows, and team analytics.
+The manager dashboard provides organizational oversight
+through employee management, training assignment workflows,
+and team analytics.
 
-Managers can create and organize training tasks, assign training individually or in bulk,
-manage employee groups, and evaluate individual and collective performance.
+Managers can create and organize training tasks, assign
+training individually or in bulk, manage employee groups,
+and evaluate individual and collective performance.
 
-These two experiences support different responsibilities while contributing to the same organizational objective.
+<Screenshot
+  src="/media/phishnet/manager.png"
+  alt="Manager dashboard displaying employee management and team analytics."
+  caption="Manager dashboard with organizational training management."
+  wide
+/>
+
+### Security Awareness
+
+During our final presentation, I demonstrated how seemingly
+legitimate corporate communications can contain indicators
+of phishing and social engineering.
+
+The following interactive exercise recreates the educational
+concept demonstrated during our presentation.
+
+<PhishNetDemo />
 
 ## User Testing & Iterations
 
@@ -162,6 +219,8 @@ application's intended users.
 Testing considered individuals across different stages
 of their professional careers, including interns,
 entry-level employees, and tenured corporate employees.
+
+<PhishNetIterations />
 
 Throughout testing and development, several additions
 and refinements were introduced:
