@@ -1,0 +1,118 @@
+---
+const members = [
+  {
+    name: "Tyler Dalton",
+    role: "Project Manager",
+    major: "Cybersecurity & Information Systems",
+    image: "/media/phishnet/tyler.jpg",
+    position: "50% 30%",
+    scale: 1.4,
+  },
+  {
+    name: "Gabe Beebe",
+    role: "Lead Developer",
+    major: "Cybersecurity",
+    image: "/media/phishnet/gabe.jpg",
+    position: "50% 40%",
+    scale: 1.1,
+    link: "https://gabrielbeebe.com",
+  },
+  {
+    name: "Girish Murali",
+    role: "Testing Manager",
+    major: "Information Technology",
+    image: "/media/phishnet/girish.jpg",
+    position: "50% 35%",
+    scale: 1,
+  },
+  {
+    name: "DJ Avant-Fletcher",
+    role: "Testing & UX Analyst",
+    major: "Software Development",
+    image: "/media/phishnet/dj.jpg",
+    position: "50% 28%",
+    scale: 1,
+  },
+  {
+    name: "Casey Cronin",
+    role: "Testing & UX Analyst",
+    major: "Cybersecurity",
+    image: "/media/phishnet/casey.jpg",
+    position: "50% 25%",
+    scale: 1,
+  },
+  {
+    name: "Cole Cumberland",
+    role: "Testing & UX Analyst",
+    major: "Cybersecurity",
+    image: "/media/phishnet/cole.jpg",
+    position: "50% 40%",
+    scale: 1,
+  },
+];
+---
+
+<section
+  class="relative left-1/2 my-10 w-[calc(100vw-2rem)]
+  max-w-[1100px] -translate-x-1/2 rounded-xl border
+  border-[var(--page-border)]
+  bg-[color-mix(in_srgb,var(--page-foreground)_4%,transparent)]
+  p-5 sm:p-8"
+  aria-label="PhishNet project team"
+>
+
+  <h3 class="!m-0 text-xl font-semibold
+    text-[var(--page-foreground)]">
+    Meet the Team
+  </h3>
+
+  <div class="mt-6 grid grid-cols-2 gap-x-4 gap-y-8
+    sm:grid-cols-3">
+    {members.map((member) => (
+      <article class="flex flex-col items-center text-center">
+
+        <div class="h-24 w-24 overflow-hidden rounded-full
+          border border-[var(--page-border)] sm:h-32 sm:w-32">
+          <img
+            src={member.image}
+            alt={member.name}
+            width="128"
+            height="128"
+            loading="lazy"
+            class="h-full w-full object-cover"
+            style={{
+              objectPosition: member.position,
+              transform: `scale(${member.scale})`,
+            }}
+          />
+        </div>
+
+        <h4 class="mt-4 text-base font-semibold
+          text-[var(--page-foreground)]">
+          {member.link ? (
+            <a
+              href={member.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:underline underline-offset-4"
+            >
+              {member.name} ↗
+            </a>
+          ) : (
+            member.name
+          )}
+        </h4>
+
+        <p class="!m-0 !mt-1 text-sm text-[var(--page-secondary)]">
+          {member.role}
+        </p>
+
+        <p class="!m-0 !mt-2 font-mono text-xs
+          text-[var(--page-muted)]">
+          {member.major}
+        </p>
+
+      </article>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,273 @@
+---
+title: PhishNet
+subtitle: Corporate Phishing Training Platform
+organization: University of Cincinnati
+role: Project Manager
+
+period: Fall 2025
+start: 2025-08-14
+end: 2025-12-15
+status: completed
+
+categories:
+  - development
+  - cybersecurity
+
+technologies:
+  - Project Management
+  - UI/UX
+  - Cybersecurity Awareness
+
+summary: >
+  A cybersecurity awareness and employee management platform
+  developed by a six-person team to centralize phishing
+  training, assignment management, and performance analytics.
+  Awarded first place in the final class project presentations.
+
+stats:
+  - value: "6"
+    label: Team Members
+    detail: Led and coordinated a multidisciplinary project team.
+  - value: "2"
+    label: User Experiences
+    detail: Dedicated employee and manager dashboards.
+  - value: "1st"
+    label: Class Presentation
+    detail: Awarded first place in the final class project presentations.
+
+links:
+  - label: View Live Application
+    url: https://fishnet.replit.app/public/
+
+  - label: View Lead Developer's Case Study
+    url: https://gabrielbeebe.com/portfolio/phishnet
+
+media:
+  hero: /media/phishnet/phishnet.jpg
+
+  gallery:
+    - src: /media/phishnet/login.png
+      alt: PhishNet login screen.
+      caption: >
+        Login screen for employees and managers to access
+        the PhishNet platform.
+    - src: /media/phishnet/employee.png
+      alt: PhishNet employee training dashboard.
+      caption: >
+        Employee dashboard displaying assigned training,
+        completion history, and individual performance.
+    - src: /media/phishnet/manager.png
+      alt: PhishNet manager analytics dashboard.
+      caption: >
+        Manager dashboard providing employee management,
+        training assignments, and team performance analytics.
+
+show:
+  resume: true
+  timeline: true
+---
+
+import PhishNetTeam from "../../components/projects/phishnet-team.astro";
+import PhishNetWorkflow from "../../components/projects/phishnet-workflow.astro";
+import PhishNetIterations from "../../components/projects/phishnet-iterations.astro";
+import PhishNetDemo from "../../components/projects/phishnet-demo.astro";
+import Screenshot from "../../components/projects/screenshot.astro";
+
+## Overview
+
+PhishNet was developed during my Fundamentals of Information Technology course (IT1050)
+at the University of Cincinnati. The premise of the semester-long project
+was straightforward: identify a real-world problem and develop a functional
+application to address it.
+
+Our team identified phishing and social engineering as persistent challenges within
+corporate environments, particularly when employees are responsible for recognizing
+potentially malicious communications.
+
+The resulting application was a centralized cybersecurity training and
+employee management platform designed to connect security awareness education,
+training assignments, and performance analytics.
+
+As project manager, I led five other team members throughout the
+development lifecycle, overseeing team coordination, project deliverables, and the final product presentation.
+
+**PhishNet ultimately earned first place in our final class project presentations.**
+
+## Challenge
+
+Phishing attacks exploit human behavior rather than relying exclusively on
+technical vulnerabilities. While organizations can implement technical security controls,
+employees remain an important part of an organization's security posture.
+
+Our challenge was to develop a platform that addressed both sides of corporate security awareness:
+educating employees and providing management with visibility into their organization's training performance.
+
+The application also needed to accommodate users with varying levels of technical knowledge
+without making the training or administrative experience unnecessarily complicated.
+
+## Context
+
+PhishNet was conceptualized as the foundation of a corporate training platform
+that could accommodate organizations of different sizes, ranging from small businesses to larger enterprises.
+
+Rather than limiting the application to a standalone phishing quiz,
+we incorporated employee management, assignment workflows, individual performance tracking,
+and organizational analytics into a single platform.
+
+This shifted the scope of the project from an educational application toward
+a more comprehensive security awareness management solution.
+
+## Project Management
+
+My primary responsibility throughout PhishNet's development was coordinating the team
+and maintaining alignment between our technical implementation and academic deliverables.
+
+I delegated responsibilities based on individual strengths, and oversaw
+assignment completion and submission.
+
+The team was structured around distinct responsibilities, including project management,
+application development, testing management, and user experience analysis.
+
+<PhishNetTeam />
+
+The technical implementation of PhishNet was led by
+[Gabe Beebe](https://gabrielbeebe.com/portfolio/phishnet),
+our lead developer. The application was developed using
+Replit, with testing and UX analysis distributed across
+the remaining team members.
+
+While Gabe led application development, my responsibilities
+centered around coordinating the team, defining project
+requirements, managing deliverables, and communicating
+the value of our solution.
+
+## Approach
+
+We approached development by identifying our target users and defining the scenarios
+in which they would interact with the application.
+
+These scenarios informed the functional requirements of the platform, including the
+separation between employee and manager experiences.
+
+Development and user testing continued throughout the semester, allowing us
+to evaluate the application and incorporate additional functionality as requirements became more apparent.
+
+## Application Design
+
+PhishNet was organized around two distinct user experiences
+within a shared application.
+
+<PhishNetWorkflow />
+
+<Screenshot
+  src="/media/phishnet/login.png"
+  alt="PhishNet login interface with employee and manager options."
+  caption="Application entry point for employees and managers."
+/>
+
+### Employee Experience
+
+The employee dashboard provides a centralized interface for
+viewing assigned training, reviewing deadlines, completing
+tasks, and monitoring individual performance.
+
+Employees can reference previously completed training,
+visualize assessment results over time, and export
+performance information through PDF and CSV reports.
+
+<Screenshot
+  src="/media/phishnet/employee.png"
+  alt="Employee dashboard displaying training assignments and performance."
+  caption="Employee training dashboard and individual performance analytics."
+  wide
+/>
+
+### Manager Experience
+
+The manager dashboard provides organizational oversight
+through employee management, training assignment workflows,
+and team analytics.
+
+Managers can create and organize training tasks, assign
+training individually or in bulk, manage employee groups,
+and evaluate individual and collective performance.
+
+<Screenshot
+  src="/media/phishnet/manager.png"
+  alt="Manager dashboard displaying employee management and team analytics."
+  caption="Manager dashboard with organizational training management."
+  wide
+/>
+
+### Security Awareness
+
+During our final presentation, I demonstrated how seemingly
+legitimate corporate communications can contain indicators
+of phishing and social engineering.
+
+The following interactive exercise recreates the educational
+concept demonstrated during our presentation.
+
+<PhishNetDemo />
+
+## User Testing & Iterations
+
+Our testing strategy progressed from guerrilla-style
+testing toward more intentional evaluation of the
+application's intended users.
+
+Testing considered individuals across different stages
+of their professional careers, including interns,
+entry-level employees, and tenured corporate employees.
+
+<PhishNetIterations />
+
+Throughout testing and development, several additions
+and refinements were introduced:
+
+- Creation of employee groups and organizations.
+- Expanded task management functionality.
+- Streamlined training assignment workflows.
+- Addition of a dedicated settings menu.
+
+These iterations helped move PhishNet beyond its initial
+prototype and toward a more comprehensive organizational
+training platform.
+
+## Outcomes
+
+By the conclusion of the semester, our team had developed
+a functional web application encompassing both employee
+training and organizational management.
+
+I delivered the final product pitch under the title
+*Operation PhishNet*, presenting the problem, our proposed
+solution, the functional prototype, our testing process,
+and the iterations made throughout development.
+
+**Our presentation earned first place among the final
+class project presentations.**
+
+## Lessons
+
+PhishNet provided an opportunity to experience the
+relationship between project management, software
+development, user experience, and technical communication.
+
+Leading a team with different technical strengths and
+responsibilities reinforced the importance of establishing
+clear ownership while maintaining a shared understanding
+of the project's objectives.
+
+The project also demonstrated how user testing can expose
+requirements that are not immediately apparent during
+initial development. Features such as organizational
+grouping and streamlined task assignment became important
+as the application evolved.
+
+More broadly, PhishNet reinforced that delivering a
+functional application requires more than implementation.
+Understanding the problem, coordinating contributors,
+evaluating usability, and communicating the value of
+the resulting product are equally important parts of
+successful project delivery.
