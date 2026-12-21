@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T12:31:40.240Z",
-  "lastSuccessfulRefresh": "2026-12-20T12:31:40.240Z",
+  "generatedAt": "2026-12-21T15:40:15.540Z",
+  "lastSuccessfulRefresh": "2026-12-21T15:40:15.540Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-12-20",
-  "commitAsOf": "2026-12-20",
+  "contributionAsOf": "2026-12-21",
+  "commitAsOf": "2026-12-21",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,18 +22,18 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-11-21",
-      "end": "2026-12-20",
+      "start": "2026-11-22",
+      "end": "2026-12-21",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-09-22",
-      "end": "2026-12-20",
+      "start": "2026-09-23",
+      "end": "2026-12-21",
       "days": 90
     },
     "commits": {
-      "start": "2026-09-22",
-      "end": "2026-12-20",
+      "start": "2026-09-23",
+      "end": "2026-12-21",
       "days": 90
     }
   },
@@ -1497,29 +1497,13 @@
     {
       "date": "2026-12-20",
       "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ],
   "commits": [
-    {
-      "repo": "homelab-infra",
-      "date": "2026-09-22"
-    },
-    {
-      "repo": "homelab-infra",
-      "date": "2026-09-22"
-    },
-    {
-      "repo": "homelab-infra",
-      "date": "2026-09-22"
-    },
-    {
-      "repo": "homelab-infra",
-      "date": "2026-09-22"
-    },
-    {
-      "repo": "homelab-infra",
-      "date": "2026-09-22"
-    },
     {
       "repo": "dotfiles",
       "date": "2026-09-24"
