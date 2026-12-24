@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T13:58:14.277Z",
-  "lastSuccessfulRefresh": "2026-12-23T13:58:14.277Z",
+  "generatedAt": "2026-12-24T14:01:02.993Z",
+  "lastSuccessfulRefresh": "2026-12-24T14:01:02.993Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-12-23",
-  "commitAsOf": "2026-12-23",
+  "contributionAsOf": "2026-12-24",
+  "commitAsOf": "2026-12-24",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,18 +22,18 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-11-24",
-      "end": "2026-12-23",
+      "start": "2026-11-25",
+      "end": "2026-12-24",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-09-25",
-      "end": "2026-12-23",
+      "start": "2026-09-26",
+      "end": "2026-12-24",
       "days": 90
     },
     "commits": {
-      "start": "2026-09-25",
-      "end": "2026-12-23",
+      "start": "2026-09-26",
+      "end": "2026-12-24",
       "days": 90
     }
   },
@@ -1508,306 +1508,14 @@
     },
     {
       "date": "2026-12-23",
-      "count": 41
+      "count": 79
+    },
+    {
+      "date": "2026-12-24",
+      "count": 4
     }
   ],
   "commits": [
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-25"
-    },
     {
       "repo": "dotfiles",
       "date": "2026-09-27"
@@ -5623,6 +5331,18 @@
     {
       "repo": "dotfiles",
       "date": "2026-12-23"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-23"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
     }
   ],
   "repositories": [
@@ -5640,7 +5360,6 @@
         "C++": 1056,
         "CMake": 396,
         "HTML": 6211,
-        "JavaScript": 231,
         "Lua": 13513,
         "QML": 7095,
         "Shell": 30824
