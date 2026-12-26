@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T13:58:33.400Z",
-  "lastSuccessfulRefresh": "2026-12-25T13:58:33.400Z",
+  "generatedAt": "2026-12-26T13:21:05.603Z",
+  "lastSuccessfulRefresh": "2026-12-26T13:21:05.603Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-12-25",
-  "commitAsOf": "2026-12-25",
+  "contributionAsOf": "2026-12-26",
+  "commitAsOf": "2026-12-26",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,18 +22,18 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-11-26",
-      "end": "2026-12-25",
+      "start": "2026-11-27",
+      "end": "2026-12-26",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-09-27",
-      "end": "2026-12-25",
+      "start": "2026-09-28",
+      "end": "2026-12-26",
       "days": 90
     },
     "commits": {
-      "start": "2026-09-27",
-      "end": "2026-12-25",
+      "start": "2026-09-28",
+      "end": "2026-12-26",
       "days": 90
     }
   },
@@ -1517,149 +1517,13 @@
     {
       "date": "2026-12-25",
       "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
     }
   ],
   "commits": [
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-09-27"
-    },
     {
       "repo": "dotfiles",
       "date": "2026-09-28"
