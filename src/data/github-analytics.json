@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T13:21:05.603Z",
-  "lastSuccessfulRefresh": "2026-12-26T13:21:05.603Z",
+  "generatedAt": "2026-12-27T13:30:52.446Z",
+  "lastSuccessfulRefresh": "2026-12-27T13:30:52.446Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-12-26",
-  "commitAsOf": "2026-12-26",
+  "contributionAsOf": "2026-12-27",
+  "commitAsOf": "2026-12-27",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,50 +22,22 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-11-27",
-      "end": "2026-12-26",
+      "start": "2026-11-28",
+      "end": "2026-12-27",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-09-28",
-      "end": "2026-12-26",
+      "start": "2026-09-29",
+      "end": "2026-12-27",
       "days": 90
     },
     "commits": {
-      "start": "2026-09-28",
-      "end": "2026-12-26",
+      "start": "2026-09-29",
+      "end": "2026-12-27",
       "days": 90
     }
   },
   "contributionDays": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1521,13 +1493,13 @@
     {
       "date": "2026-12-26",
       "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
     }
   ],
   "commits": [
-    {
-      "repo": "dotfiles",
-      "date": "2026-09-28"
-    },
     {
       "repo": "dotfiles",
       "date": "2026-09-29"
