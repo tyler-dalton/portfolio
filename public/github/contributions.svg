@@ -5956,14 +5956,14 @@
             width="10"
             height="10"
             rx="2"
-            fill="#1a4a6b"
+            fill="#1d6fa4"
             data-date="2026-12-24"
-            data-count="4"
+            data-count="34"
             tabindex="0"
             role="img"
-            aria-label="2026-12-24: 4 contributions"
+            aria-label="2026-12-24: 34 contributions"
           >
-            <title>2026-12-24: 4 contributions</title>
+            <title>2026-12-24: 34 contributions</title>
           </rect>
         
           <rect
@@ -6004,14 +6004,30 @@
             width="10"
             height="10"
             rx="2"
-            fill="#405467"
+            fill="#1a4a6b"
             data-date="2026-12-27"
+            data-count="10"
+            tabindex="0"
+            role="img"
+            aria-label="2026-12-27: 10 contributions"
+          >
+            <title>2026-12-27: 10 contributions</title>
+          </rect>
+        
+          <rect
+            x="710"
+            y="37"
+            width="10"
+            height="10"
+            rx="2"
+            fill="#405467"
+            data-date="2026-12-28"
             data-count="0"
             tabindex="0"
             role="img"
-            aria-label="2026-12-27: 0 contributions"
+            aria-label="2026-12-28: 0 contributions"
           >
-            <title>2026-12-27: 0 contributions</title>
+            <title>2026-12-28: 0 contributions</title>
           </rect>
         
 
