@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T15:10:00.537Z",
-  "lastSuccessfulRefresh": "2026-12-29T15:10:00.537Z",
+  "generatedAt": "2026-12-30T14:29:07.800Z",
+  "lastSuccessfulRefresh": "2026-12-30T14:29:07.800Z",
   "timezone": "UTC",
-  "contributionAsOf": "2026-12-29",
-  "commitAsOf": "2026-12-29",
+  "contributionAsOf": "2026-12-30",
+  "commitAsOf": "2026-12-30",
   "source": {
     "contributions": "public/github/contributions.svg",
     "commits": "https://api.github.com/repos/tyler-dalton/{repo}/commits",
@@ -22,18 +22,18 @@
   },
   "windows": {
     "metrics": {
-      "start": "2026-11-30",
-      "end": "2026-12-29",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
       "days": 30
     },
     "weekdays": {
-      "start": "2026-10-01",
-      "end": "2026-12-29",
+      "start": "2026-10-02",
+      "end": "2026-12-30",
       "days": 90
     },
     "commits": {
-      "start": "2026-10-01",
-      "end": "2026-12-29",
+      "start": "2026-10-02",
+      "end": "2026-12-30",
       "days": 90
     }
   },
@@ -1484,7 +1484,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 34
+      "count": 42
     },
     {
       "date": "2026-12-25",
@@ -1500,314 +1500,18 @@
     },
     {
       "date": "2026-12-28",
-      "count": 0
+      "count": 5
     },
     {
       "date": "2026-12-29",
-      "count": 42
+      "count": 61
+    },
+    {
+      "date": "2026-12-30",
+      "count": 6
     }
   ],
   "commits": [
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "portfolio",
-      "date": "2026-10-01"
-    },
     {
       "repo": "portfolio",
       "date": "2026-10-02"
@@ -4825,6 +4529,38 @@
       "date": "2026-12-24"
     },
     {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-24"
+    },
+    {
       "repo": "homelab-infra",
       "date": "2026-12-24"
     },
@@ -4987,6 +4723,54 @@
     {
       "repo": "deployment-bags",
       "date": "2026-12-29"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-29"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-29"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-29"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-29"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-29"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
+    },
+    {
+      "repo": "dotfiles",
+      "date": "2026-12-30"
     }
   ],
   "repositories": [
@@ -5006,7 +4790,7 @@
         "HTML": 6211,
         "Lua": 13513,
         "QML": 7095,
-        "Shell": 30824
+        "Shell": 33020
       }
     },
     {
